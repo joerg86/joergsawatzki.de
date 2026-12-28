@@ -56,7 +56,13 @@
             {% if packliste.hero_bild %}
             <img src="{{ packliste.hero_bild }}" alt="{{ packliste.name }}" class="w-full h-full object-cover">
             {% else %}
-            <div class="w-full h-full bg-gradient-to-br from-gray-800 to-gray-900"></div>
+            <!-- Platzhalter ohne Titelbild -->
+            <svg class="w-full h-full" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="800" height="400" fill="#374151"/>
+                <circle cx="560" cy="110" r="42" fill="#f97316"/>
+                <path d="M0 260 L130 150 L230 225 L370 90 L500 215 L610 140 L800 270 V400 H0 Z" fill="#4b5563"/>
+                <path d="M0 330 L170 220 L300 300 L450 190 L620 305 L720 250 L800 300 V400 H0 Z" fill="#1f2937"/>
+            </svg>
             {% endif %}
             
             <!-- Gradient Overlay -->
